@@ -14,10 +14,11 @@ A CMake-based C++ project template designed for WSL (Windows Subsystem for Linux
 │       ├── include/            # Module headers
 │       └── build/              # Module build output (generated)
 ├── NN_<name>/                  # Additional modules auto-discovered
-│   ├── CMakeLists.txt
-│   ├── src/
-│   ├── include/
-│   └── build/
+│   └── sub_module_name/                  # Submodule
+│       ├── CMakeLists.txt      # Module-specific CMake configuration
+│       ├── src/
+│       ├── include/
+│       └── build/
 ├── .editorconfig               # Editor configuration
 ├── .vscode/                    # VS Code settings and extensions
 └── README.md                   # This file
@@ -27,9 +28,10 @@ A CMake-based C++ project template designed for WSL (Windows Subsystem for Linux
 
 Create a new module by:
 1. Creating a directory: `NN_<name>/` (where NN is a 2-digit number, e.g., `01_advanced/`)
-2. Adding subdirectories: `src/` and `include/`
-3. Creating `CMakeLists.txt` in the module directory
-4. **No manual configuration needed** — the root `CMakeLists.txt` auto-discovers all `NN_*` directories
+2. Add submodule dir
+3. Adding subdirectories: `src/` and `include/`
+4. Creating `CMakeLists.txt` in the module directory
+5. **No manual configuration needed** — the root `CMakeLists.txt` auto-discovers all `NN_*` directories
 
 Pattern: Modules must follow `NN_<name>` naming convention where NN is a 2-digit number.
 
