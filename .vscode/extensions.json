@@ -1,0 +1,10 @@
+{
+    "recommendations": [
+        "ms-vscode.cpptools",
+        "ms-vscode.cmake-tools",
+        "ms-vscode-remote.remote-wsl",
+        "EditorConfig.EditorConfig",
+        "cheshirecat.cmake-format",
+        "twxs.cmake"
+    ]
+}
