@@ -1,12 +1,13 @@
-# CMakeLists.txt for 00_books/basic module
+# CMakeLists.txt for submodule
 
 # Add include directories for this module
 include_directories(${CMAKE_CURRENT_SOURCE_DIR}/include)
 
-# Source files for this module
-set(BASIC_SOURCES
-    src/main.cpp
-)
+# Source files for this module - automatically find all .cpp files
+file(GLOB SOURCES "src/*.cpp")
 
-# Create executable
-add_executable(learn_cpp_basic ${BASIC_SOURCES})
+# Get the submodule name from the directory name
+get_filename_component(SUBMODULE_NAME ${CMAKE_CURRENT_SOURCE_DIR} NAME)
+
+# Create executable with submodule name
+add_executable(${SUBMODULE_NAME} ${SOURCES})
